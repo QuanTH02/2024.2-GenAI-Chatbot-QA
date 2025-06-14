@@ -1,0 +1,36 @@
+# Healthcare AI Configuration
+
+# RECOMMENDED: Use Gemini API (FREE tier with generous limits!)
+# Get your free API key at: https://ai.google.dev/gemini-api/docs/api-key
+GOOGLE_API_KEY=your_key_here
+USE_GEMINI=true
+GEMINI_MODEL=gemini-2.0-flash
+
+# OpenAI Configuration (optional - paid service)
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Free Embedding Configuration
+USE_FREE_EMBEDDINGS=true
+FREE_EMBEDDING_MODEL=all-MiniLM-L6-v2
+
+# Model Configuration
+MODEL_LLM=gpt-4o-mini
+TEMPERATURE=0
+MODEL_RERANK=ms-marco-MiniLM-L-12-v2
+
+# Database Configuration
+DATABASE=rag
+HOST=localhost
+PORT=5432
+USER=postgres
+PASSWORD=123123
+
+# Vector Store Paths
+SYSTEM_DATABASE=./vectorstores/db_faiss
+USER_DATABASE=./vectorstores/db_faiss_for_user
+SYSTEM_DOCUMENT=./data/data_system
+USER_DOCUMENT=./data/data_user
+
+# Chunk Configuration
+CHUNK_SIZE=1000
+CHUNK_OVERLAP=200

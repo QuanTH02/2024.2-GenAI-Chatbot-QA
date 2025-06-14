@@ -1,0 +1,52 @@
+
+# Cardiology - Heart and Cardiovascular Health
+
+## Common Cardiovascular Conditions
+
+### Coronary Artery Disease (CAD)
+**Definition**: Narrowing of coronary arteries due to plaque buildup
+**Risk Factors**: High cholesterol, hypertension, smoking, diabetes, family history
+**Symptoms**: Chest pain (angina), shortness of breath, fatigue
+**Management**: Lifestyle changes, medications, possible procedures (angioplasty, bypass)
+
+### Heart Failure
+**Definition**: Heart's inability to pump blood effectively
+**Types**: Systolic (reduced ejection fraction) vs. Diastolic (preserved ejection fraction)
+**Symptoms**: Shortness of breath, fatigue, swelling in legs/feet
+**Management**: ACE inhibitors, diuretics, lifestyle modifications
+
+### Atrial Fibrillation
+**Definition**: Irregular heart rhythm affecting the atria
+**Symptoms**: Palpitations, fatigue, shortness of breath, dizziness
+**Complications**: Increased stroke risk
+**Management**: Rate/rhythm control, anticoagulation therapy
+
+## Cardiovascular Risk Assessment
+### Framingham Risk Score
+- Estimates 10-year cardiovascular disease risk
+- Factors: Age, sex, cholesterol levels, blood pressure, smoking, diabetes
+
+### ASCVD Risk Calculator
+- American Heart Association tool
+- Guides statin therapy decisions
+- Includes race/ethnicity factors
+
+## Heart-Healthy Lifestyle
+### Diet Recommendations
+- DASH diet or Mediterranean diet
+- Limit sodium to <2300mg/day
+- Increase fruits, vegetables, whole grains
+- Choose lean proteins and healthy fats
+
+### Exercise Guidelines
+- 150 minutes moderate-intensity aerobic activity weekly
+- 2+ days of muscle-strengthening activities
+- Start slowly and progress gradually
+
+### Risk Factor Management
+- Blood pressure <130/80 mmHg
+- LDL cholesterol <100 mg/dL (lower for high-risk patients)
+- HbA1c <7% for diabetes
+- Smoking cessation
+
+**Emergency Signs**: Call 911 for chest pain, severe shortness of breath, sudden weakness, or signs of stroke.

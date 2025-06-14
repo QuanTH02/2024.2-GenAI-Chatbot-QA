@@ -1,0 +1,12 @@
+Đây là tài liệu test để kiểm tra chức năng upload file.
+
+Nội dung chính:
+- Đây là một tài liệu về sức khỏe
+- Chứa thông tin về dinh dưỡng và tập thể dục
+- Khuyến nghị uống đủ nước mỗi ngày
+- Tập thể dục ít nhất 30 phút mỗi ngày
+- Ăn nhiều rau xanh và trái cây
+
+Kết luận:
+Việc duy trì lối sống lành mạnh rất quan trọng cho sức khỏe tổng thể.
+Hãy tham khảo ý kiến bác sĩ trước khi thay đổi chế độ ăn uống hoặc tập luyện. 

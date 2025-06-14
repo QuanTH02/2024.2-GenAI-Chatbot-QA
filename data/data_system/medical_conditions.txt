@@ -1,0 +1,111 @@
+# Common Medical Conditions - Healthcare Knowledge Base
+
+## Cardiovascular Diseases
+
+### Hypertension (High Blood Pressure)
+**Definition**: Blood pressure consistently above 140/90 mmHg
+**Symptoms**: Often asymptomatic, may include headaches, dizziness, chest pain
+**Risk Factors**: Age, obesity, smoking, high sodium intake, family history
+**Management**: 
+- Lifestyle changes: DASH diet, regular exercise, weight management
+- Medications: ACE inhibitors, diuretics, beta-blockers as prescribed
+- Regular monitoring and follow-up with healthcare provider
+
+### Diabetes Mellitus Type 2
+**Definition**: Chronic condition affecting blood sugar regulation
+**Symptoms**: Increased thirst, frequent urination, fatigue, blurred vision
+**Risk Factors**: Obesity, sedentary lifestyle, family history, age over 45
+**Management**:
+- Blood glucose monitoring
+- Healthy diet with carbohydrate control
+- Regular physical activity
+- Medications as prescribed (metformin, insulin, etc.)
+- Regular HbA1c testing
+
+## Respiratory Conditions
+
+### Asthma
+**Definition**: Chronic inflammatory airway disease
+**Symptoms**: Wheezing, shortness of breath, chest tightness, coughing
+**Triggers**: Allergens, exercise, cold air, stress, respiratory infections
+**Management**:
+- Avoid known triggers
+- Use prescribed inhalers (rescue and controller medications)
+- Peak flow monitoring
+- Asthma action plan with healthcare provider
+
+### COPD (Chronic Obstructive Pulmonary Disease)
+**Definition**: Progressive lung disease limiting airflow
+**Symptoms**: Chronic cough, shortness of breath, mucus production
+**Risk Factors**: Smoking (primary cause), air pollution, occupational exposure
+**Management**:
+- Smoking cessation (most important)
+- Bronchodilators and anti-inflammatory medications
+- Pulmonary rehabilitation
+- Oxygen therapy if needed
+
+## Mental Health
+
+### Depression
+**Definition**: Persistent feelings of sadness and loss of interest
+**Symptoms**: Sadness, hopelessness, fatigue, sleep disturbances, appetite changes
+**Risk Factors**: Family history, trauma, chronic illness, substance abuse
+**Management**:
+- Psychotherapy (CBT, interpersonal therapy)
+- Medications (antidepressants) as prescribed
+- Lifestyle changes: exercise, social support, stress management
+- Regular mental health check-ups
+
+### Anxiety Disorders
+**Definition**: Excessive worry or fear that interferes with daily activities
+**Symptoms**: Restlessness, rapid heartbeat, sweating, difficulty concentrating
+**Types**: Generalized anxiety, panic disorder, social anxiety, specific phobias
+**Management**:
+- Cognitive-behavioral therapy
+- Relaxation techniques and mindfulness
+- Medications if prescribed
+- Lifestyle modifications
+
+## Musculoskeletal Conditions
+
+### Arthritis
+**Types**: Osteoarthritis (wear-and-tear), Rheumatoid arthritis (autoimmune)
+**Symptoms**: Joint pain, stiffness, swelling, reduced range of motion
+**Management**:
+- Physical therapy and gentle exercise
+- Weight management
+- Hot/cold therapy
+- Anti-inflammatory medications as prescribed
+- Joint protection techniques
+
+## Preventive Care Guidelines
+
+### Annual Health Screenings
+- **Blood Pressure**: Annually for adults over 18
+- **Cholesterol**: Every 5 years starting at age 20
+- **Diabetes**: Every 3 years starting at age 45
+- **Cancer Screenings**: 
+  - Mammography: Ages 50-74 every 2 years
+  - Colonoscopy: Ages 50-75 every 10 years
+  - Cervical cancer: Ages 21-65 every 3 years
+- **Bone Density**: Women 65+ and postmenopausal women with risk factors
+
+### Vaccinations
+- **Annual Flu Shot**: All adults
+- **COVID-19**: As recommended by health authorities
+- **Tdap**: Every 10 years
+- **Shingles**: Adults 50+
+- **Pneumonia**: Adults 65+
+
+## Emergency Warning Signs
+**Seek immediate medical attention for:**
+- Chest pain or pressure
+- Difficulty breathing or shortness of breath
+- Severe headache with vision changes
+- Signs of stroke (F.A.S.T.): Face drooping, Arm weakness, Speech difficulty, Time to call 911
+- Severe abdominal pain
+- High fever (>103°F/39.4°C)
+- Severe allergic reactions
+- Thoughts of self-harm
+
+**Disclaimer**: This information is for educational purposes only and does not replace professional medical advice, diagnosis, or treatment. Always consult with qualified healthcare professionals for medical concerns. 

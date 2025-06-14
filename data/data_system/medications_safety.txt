@@ -1,0 +1,161 @@
+# Medication Safety and Drug Information
+
+## Common Over-the-Counter Medications
+
+### Pain Relievers (Analgesics)
+
+#### Acetaminophen (Tylenol)
+**Uses**: Pain relief, fever reduction
+**Dosage**: Adults: 325-650mg every 4-6 hours, max 3000mg/day
+**Warnings**: 
+- Avoid alcohol while taking
+- Can cause liver damage if overdosed
+- Check other medications for acetaminophen content
+**Interactions**: Blood thinners (warfarin), certain antibiotics
+
+#### Ibuprofen (Advil, Motrin)
+**Uses**: Pain relief, fever reduction, inflammation
+**Dosage**: Adults: 200-400mg every 4-6 hours, max 1200mg/day OTC
+**Warnings**: 
+- Take with food to prevent stomach upset
+- Avoid if history of ulcers or kidney disease
+- Can increase blood pressure
+**Interactions**: Blood thinners, ACE inhibitors, diuretics
+
+#### Aspirin
+**Uses**: Pain relief, fever reduction, heart attack prevention (low dose)
+**Dosage**: Pain: 325-650mg every 4 hours; Heart protection: 81mg daily
+**Warnings**: 
+- Avoid in children with viral infections (Reye's syndrome risk)
+- Increases bleeding risk
+- Can cause stomach ulcers
+**Interactions**: Blood thinners, diabetes medications
+
+### Allergy Medications
+
+#### Antihistamines
+**First Generation (Sedating)**:
+- Diphenhydramine (Benadryl): 25-50mg every 4-6 hours
+- Causes drowsiness, dry mouth
+- Avoid driving or operating machinery
+
+**Second Generation (Non-sedating)**:
+- Loratadine (Claritin): 10mg once daily
+- Cetirizine (Zyrtec): 10mg once daily
+- Less drowsiness, longer lasting
+
+### Cold and Cough Medications
+
+#### Decongestants
+- **Pseudoephedrine**: 30-60mg every 4-6 hours
+- **Phenylephrine**: 10mg every 4 hours
+- **Warnings**: Can increase blood pressure and heart rate
+- **Avoid if**: High blood pressure, heart disease, prostate enlargement
+
+#### Cough Suppressants
+- **Dextromethorphan**: 15-30mg every 4 hours
+- **Side effects**: Drowsiness, dizziness
+- **Interactions**: MAO inhibitors, SSRIs
+
+## Prescription Medication Categories
+
+### Antibiotics
+**Important Guidelines**:
+- Take exactly as prescribed, complete full course
+- Don't share with others or save leftover pills
+- Take with or without food as directed
+- Common side effects: Nausea, diarrhea, yeast infections
+**Resistance Prevention**: Use only when prescribed, never for viral infections
+
+### Blood Pressure Medications
+
+#### ACE Inhibitors (lisinopril, enalapril)
+**Monitoring**: Regular blood pressure and kidney function tests
+**Side effects**: Dry cough, elevated potassium
+**Avoid**: Potassium supplements unless prescribed
+
+#### Diuretics (hydrochlorothiazide, furosemide)
+**Monitoring**: Electrolytes, kidney function
+**Side effects**: Dehydration, low potassium, increased urination
+**Timing**: Take in morning to avoid nighttime urination
+
+### Diabetes Medications
+
+#### Metformin
+**Instructions**: Take with meals to reduce stomach upset
+**Monitoring**: Kidney function, vitamin B12 levels
+**Side effects**: Nausea, diarrhea, metallic taste
+**Contraindications**: Severe kidney or liver disease
+
+## Drug Interactions and Safety
+
+### Dangerous Drug Combinations
+**Blood Thinners + NSAIDs**: Increased bleeding risk
+**ACE Inhibitors + Potassium Supplements**: Dangerous potassium levels
+**Sedatives + Alcohol**: Dangerous respiratory depression
+**MAO Inhibitors + Certain Foods**: Hypertensive crisis
+
+### Food-Drug Interactions
+**Grapefruit**: Affects many medications (statins, blood pressure meds)
+**Vitamin K Rich Foods**: Can interfere with warfarin
+**Calcium**: Can reduce absorption of some antibiotics
+**Alcohol**: Can enhance or reduce medication effects
+
+### Age-Related Considerations
+
+#### Pediatric Dosing
+- Always use pediatric formulations
+- Dose by weight, not age
+- Never give aspirin to children with viral infections
+- Check with pediatrician before giving any medication
+
+#### Elderly Considerations
+- Start low, go slow with new medications
+- Higher risk of drug interactions
+- More sensitive to side effects
+- Review medications regularly with healthcare provider
+
+## Medication Safety Tips
+
+### Storage Guidelines
+- Store in cool, dry place (not bathroom)
+- Keep original containers with labels
+- Check expiration dates regularly
+- Dispose of expired medications safely
+- Keep medications away from children
+
+### Taking Medications Safely
+1. **Read labels carefully** - dose, timing, special instructions
+2. **Use measuring devices** provided with liquid medications
+3. **Set reminders** for consistent timing
+4. **Keep updated list** of all medications and supplements
+5. **Inform all healthcare providers** about all medications taken
+
+### When to Contact Healthcare Provider
+- Unexpected side effects
+- Symptoms don't improve as expected
+- Questions about drug interactions
+- Need to stop medication before surgery
+- Running low on prescription medications
+
+### Emergency Situations
+**Seek immediate medical attention for:**
+- Severe allergic reactions (difficulty breathing, swelling)
+- Signs of overdose (confusion, difficulty breathing, unconsciousness)
+- Severe side effects (chest pain, severe rash, high fever)
+
+## Supplement and Herbal Medicine Safety
+
+### Common Supplements
+**Multivitamins**: Generally safe, avoid mega-doses
+**Vitamin D**: Important for bone health, get blood levels checked
+**Omega-3**: Can interact with blood thinners
+**Probiotics**: Generally safe, may help with antibiotic-related diarrhea
+
+### Herbal Interactions
+**St. John's Wort**: Interferes with many prescription medications
+**Ginkgo**: Can increase bleeding risk
+**Garlic supplements**: Can enhance blood-thinning effects
+**Always inform healthcare providers** about all supplements taken
+
+**Disclaimer**: This information is for educational purposes only. Always consult healthcare professionals before starting, stopping, or changing any medications. Never disregard professional medical advice based on information provided here. 

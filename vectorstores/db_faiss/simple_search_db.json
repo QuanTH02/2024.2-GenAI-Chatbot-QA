@@ -1,0 +1,417 @@
+{
+  "documents": [
+    {
+      "id": 0,
+      "content": "# Healthcare Basics",
+      "source": "healthcare_basics.txt",
+      "length": 20
+    },
+    {
+      "id": 1,
+      "content": "## Common Health Tips\n1. Maintain a balanced diet with plenty of fruits and vegetables\n2. Exercise regularly - at least 30 minutes a day\n3. Get adequate sleep (7-9 hours for adults)\n4. Stay hydrated by drinking plenty of water\n5. Practice good hygiene, especially hand washing\n6. Schedule regular check-ups with your healthcare provider",
+      "source": "healthcare_basics.txt",
+      "length": 336
+    },
+    {
+      "id": 2,
+      "content": "## Warning Signs to See a Doctor\n- Persistent fever over 101°F (38.3°C)\n- Severe chest pain or difficulty breathing\n- Sudden severe headache\n- Signs of stroke: face drooping, arm weakness, speech difficulty\n- Severe abdominal pain\n- Any symptoms that concern you",
+      "source": "healthcare_basics.txt",
+      "length": 262
+    },
+    {
+      "id": 3,
+      "content": "## Mental Health\n- Mental health is as important as physical health\n- Seek help if you experience persistent sadness, anxiety, or mood changes\n- Practice stress management techniques like meditation or deep breathing\n- Maintain social connections and relationships",
+      "source": "healthcare_basics.txt",
+      "length": 264
+    },
+    {
+      "id": 4,
+      "content": "## First Aid Basics\n- For cuts: Clean, apply pressure, and bandage\n- For burns: Cool with running water, don't use ice\n- For sprains: Rest, ice, compression, elevation (RICE)\n- Call emergency services (911) for serious injuries",
+      "source": "healthcare_basics.txt",
+      "length": 227
+    },
+    {
+      "id": 5,
+      "content": "Remember: This information is for educational purposes only and does not replace professional medical advice.",
+      "source": "healthcare_basics.txt",
+      "length": 110
+    },
+    {
+      "id": 6,
+      "content": "# Common Medical Conditions - Healthcare Knowledge Base",
+      "source": "medical_conditions.txt",
+      "length": 55
+    },
+    {
+      "id": 7,
+      "content": "## Cardiovascular Diseases",
+      "source": "medical_conditions.txt",
+      "length": 26
+    },
+    {
+      "id": 8,
+      "content": "### Hypertension (High Blood Pressure)\n**Definition**: Blood pressure consistently above 140/90 mmHg\n**Symptoms**: Often asymptomatic, may include headaches, dizziness, chest pain\n**Risk Factors**: Age, obesity, smoking, high sodium intake, family history\n**Management**: \n- Lifestyle changes: DASH diet, regular exercise, weight management\n- Medications: ACE inhibitors, diuretics, beta-blockers as prescribed\n- Regular monitoring and follow-up with healthcare provider",
+      "source": "medical_conditions.txt",
+      "length": 470
+    },
+    {
+      "id": 9,
+      "content": "### Diabetes Mellitus Type 2\n**Definition**: Chronic condition affecting blood sugar regulation\n**Symptoms**: Increased thirst, frequent urination, fatigue, blurred vision\n**Risk Factors**: Obesity, sedentary lifestyle, family history, age over 45\n**Management**:\n- Blood glucose monitoring\n- Healthy diet with carbohydrate control\n- Regular physical activity\n- Medications as prescribed (metformin, insulin, etc.)\n- Regular HbA1c testing",
+      "source": "medical_conditions.txt",
+      "length": 438
+    },
+    {
+      "id": 10,
+      "content": "## Respiratory Conditions",
+      "source": "medical_conditions.txt",
+      "length": 25
+    },
+    {
+      "id": 11,
+      "content": "### Asthma\n**Definition**: Chronic inflammatory airway disease\n**Symptoms**: Wheezing, shortness of breath, chest tightness, coughing\n**Triggers**: Allergens, exercise, cold air, stress, respiratory infections\n**Management**:\n- Avoid known triggers\n- Use prescribed inhalers (rescue and controller medications)\n- Peak flow monitoring\n- Asthma action plan with healthcare provider",
+      "source": "medical_conditions.txt",
+      "length": 379
+    },
+    {
+      "id": 12,
+      "content": "### COPD (Chronic Obstructive Pulmonary Disease)\n**Definition**: Progressive lung disease limiting airflow\n**Symptoms**: Chronic cough, shortness of breath, mucus production\n**Risk Factors**: Smoking (primary cause), air pollution, occupational exposure\n**Management**:\n- Smoking cessation (most important)\n- Bronchodilators and anti-inflammatory medications\n- Pulmonary rehabilitation\n- Oxygen therapy if needed",
+      "source": "medical_conditions.txt",
+      "length": 412
+    },
+    {
+      "id": 13,
+      "content": "## Mental Health",
+      "source": "medical_conditions.txt",
+      "length": 16
+    },
+    {
+      "id": 14,
+      "content": "### Depression\n**Definition**: Persistent feelings of sadness and loss of interest\n**Symptoms**: Sadness, hopelessness, fatigue, sleep disturbances, appetite changes\n**Risk Factors**: Family history, trauma, chronic illness, substance abuse\n**Management**:\n- Psychotherapy (CBT, interpersonal therapy)\n- Medications (antidepressants) as prescribed\n- Lifestyle changes: exercise, social support, stress management\n- Regular mental health check-ups",
+      "source": "medical_conditions.txt",
+      "length": 446
+    },
+    {
+      "id": 15,
+      "content": "### Anxiety Disorders\n**Definition**: Excessive worry or fear that interferes with daily activities\n**Symptoms**: Restlessness, rapid heartbeat, sweating, difficulty concentrating\n**Types**: Generalized anxiety, panic disorder, social anxiety, specific phobias\n**Management**:\n- Cognitive-behavioral therapy\n- Relaxation techniques and mindfulness\n- Medications if prescribed\n- Lifestyle modifications",
+      "source": "medical_conditions.txt",
+      "length": 401
+    },
+    {
+      "id": 16,
+      "content": "## Musculoskeletal Conditions",
+      "source": "medical_conditions.txt",
+      "length": 29
+    },
+    {
+      "id": 17,
+      "content": "### Arthritis\n**Types**: Osteoarthritis (wear-and-tear), Rheumatoid arthritis (autoimmune)\n**Symptoms**: Joint pain, stiffness, swelling, reduced range of motion\n**Management**:\n- Physical therapy and gentle exercise\n- Weight management\n- Hot/cold therapy\n- Anti-inflammatory medications as prescribed\n- Joint protection techniques",
+      "source": "medical_conditions.txt",
+      "length": 331
+    },
+    {
+      "id": 18,
+      "content": "## Preventive Care Guidelines",
+      "source": "medical_conditions.txt",
+      "length": 29
+    },
+    {
+      "id": 19,
+      "content": "### Annual Health Screenings\n- **Blood Pressure**: Annually for adults over 18\n- **Cholesterol**: Every 5 years starting at age 20\n- **Diabetes**: Every 3 years starting at age 45\n- **Cancer Screenings**: \n  - Mammography: Ages 50-74 every 2 years\n  - Colonoscopy: Ages 50-75 every 10 years\n  - Cervical cancer: Ages 21-65 every 3 years\n- **Bone Density**: Women 65+ and postmenopausal women with risk factors",
+      "source": "medical_conditions.txt",
+      "length": 409
+    },
+    {
+      "id": 20,
+      "content": "### Vaccinations\n- **Annual Flu Shot**: All adults\n- **COVID-19**: As recommended by health authorities\n- **Tdap**: Every 10 years\n- **Shingles**: Adults 50+\n- **Pneumonia**: Adults 65+",
+      "source": "medical_conditions.txt",
+      "length": 185
+    },
+    {
+      "id": 21,
+      "content": "## Emergency Warning Signs\n**Seek immediate medical attention for:**\n- Chest pain or pressure\n- Difficulty breathing or shortness of breath\n- Severe headache with vision changes\n- Signs of stroke (F.A.S.T.): Face drooping, Arm weakness, Speech difficulty, Time to call 911\n- Severe abdominal pain\n- High fever (>103°F/39.4°C)\n- Severe allergic reactions\n- Thoughts of self-harm",
+      "source": "medical_conditions.txt",
+      "length": 377
+    },
+    {
+      "id": 22,
+      "content": "**Disclaimer**: This information is for educational purposes only and does not replace professional medical advice, diagnosis, or treatment. Always consult with qualified healthcare professionals for medical concerns.",
+      "source": "medical_conditions.txt",
+      "length": 218
+    },
+    {
+      "id": 23,
+      "content": "# Medication Safety and Drug Information",
+      "source": "medications_safety.txt",
+      "length": 40
+    },
+    {
+      "id": 24,
+      "content": "## Common Over-the-Counter Medications",
+      "source": "medications_safety.txt",
+      "length": 38
+    },
+    {
+      "id": 25,
+      "content": "### Pain Relievers (Analgesics)",
+      "source": "medications_safety.txt",
+      "length": 31
+    },
+    {
+      "id": 26,
+      "content": "#### Acetaminophen (Tylenol)\n**Uses**: Pain relief, fever reduction\n**Dosage**: Adults: 325-650mg every 4-6 hours, max 3000mg/day\n**Warnings**: \n- Avoid alcohol while taking\n- Can cause liver damage if overdosed\n- Check other medications for acetaminophen content\n**Interactions**: Blood thinners (warfarin), certain antibiotics",
+      "source": "medications_safety.txt",
+      "length": 328
+    },
+    {
+      "id": 27,
+      "content": "#### Ibuprofen (Advil, Motrin)\n**Uses**: Pain relief, fever reduction, inflammation\n**Dosage**: Adults: 200-400mg every 4-6 hours, max 1200mg/day OTC\n**Warnings**: \n- Take with food to prevent stomach upset\n- Avoid if history of ulcers or kidney disease\n- Can increase blood pressure\n**Interactions**: Blood thinners, ACE inhibitors, diuretics",
+      "source": "medications_safety.txt",
+      "length": 343
+    },
+    {
+      "id": 28,
+      "content": "#### Aspirin\n**Uses**: Pain relief, fever reduction, heart attack prevention (low dose)\n**Dosage**: Pain: 325-650mg every 4 hours; Heart protection: 81mg daily\n**Warnings**: \n- Avoid in children with viral infections (Reye's syndrome risk)\n- Increases bleeding risk\n- Can cause stomach ulcers\n**Interactions**: Blood thinners, diabetes medications",
+      "source": "medications_safety.txt",
+      "length": 347
+    },
+    {
+      "id": 29,
+      "content": "### Allergy Medications",
+      "source": "medications_safety.txt",
+      "length": 23
+    },
+    {
+      "id": 30,
+      "content": "#### Antihistamines\n**First Generation (Sedating)**:\n- Diphenhydramine (Benadryl): 25-50mg every 4-6 hours\n- Causes drowsiness, dry mouth\n- Avoid driving or operating machinery",
+      "source": "medications_safety.txt",
+      "length": 176
+    },
+    {
+      "id": 31,
+      "content": "**Second Generation (Non-sedating)**:\n- Loratadine (Claritin): 10mg once daily\n- Cetirizine (Zyrtec): 10mg once daily\n- Less drowsiness, longer lasting",
+      "source": "medications_safety.txt",
+      "length": 151
+    },
+    {
+      "id": 32,
+      "content": "### Cold and Cough Medications",
+      "source": "medications_safety.txt",
+      "length": 30
+    },
+    {
+      "id": 33,
+      "content": "#### Decongestants\n- **Pseudoephedrine**: 30-60mg every 4-6 hours\n- **Phenylephrine**: 10mg every 4 hours\n- **Warnings**: Can increase blood pressure and heart rate\n- **Avoid if**: High blood pressure, heart disease, prostate enlargement",
+      "source": "medications_safety.txt",
+      "length": 237
+    },
+    {
+      "id": 34,
+      "content": "#### Cough Suppressants\n- **Dextromethorphan**: 15-30mg every 4 hours\n- **Side effects**: Drowsiness, dizziness\n- **Interactions**: MAO inhibitors, SSRIs",
+      "source": "medications_safety.txt",
+      "length": 153
+    },
+    {
+      "id": 35,
+      "content": "## Prescription Medication Categories",
+      "source": "medications_safety.txt",
+      "length": 37
+    },
+    {
+      "id": 36,
+      "content": "### Antibiotics\n**Important Guidelines**:\n- Take exactly as prescribed, complete full course\n- Don't share with others or save leftover pills\n- Take with or without food as directed\n- Common side effects: Nausea, diarrhea, yeast infections\n**Resistance Prevention**: Use only when prescribed, never for viral infections",
+      "source": "medications_safety.txt",
+      "length": 319
+    },
+    {
+      "id": 37,
+      "content": "### Blood Pressure Medications",
+      "source": "medications_safety.txt",
+      "length": 30
+    },
+    {
+      "id": 38,
+      "content": "#### ACE Inhibitors (lisinopril, enalapril)\n**Monitoring**: Regular blood pressure and kidney function tests\n**Side effects**: Dry cough, elevated potassium\n**Avoid**: Potassium supplements unless prescribed",
+      "source": "medications_safety.txt",
+      "length": 207
+    },
+    {
+      "id": 39,
+      "content": "#### Diuretics (hydrochlorothiazide, furosemide)\n**Monitoring**: Electrolytes, kidney function\n**Side effects**: Dehydration, low potassium, increased urination\n**Timing**: Take in morning to avoid nighttime urination",
+      "source": "medications_safety.txt",
+      "length": 217
+    },
+    {
+      "id": 40,
+      "content": "### Diabetes Medications",
+      "source": "medications_safety.txt",
+      "length": 24
+    },
+    {
+      "id": 41,
+      "content": "#### Metformin\n**Instructions**: Take with meals to reduce stomach upset\n**Monitoring**: Kidney function, vitamin B12 levels\n**Side effects**: Nausea, diarrhea, metallic taste\n**Contraindications**: Severe kidney or liver disease",
+      "source": "medications_safety.txt",
+      "length": 229
+    },
+    {
+      "id": 42,
+      "content": "## Drug Interactions and Safety",
+      "source": "medications_safety.txt",
+      "length": 31
+    },
+    {
+      "id": 43,
+      "content": "### Dangerous Drug Combinations\n**Blood Thinners + NSAIDs**: Increased bleeding risk\n**ACE Inhibitors + Potassium Supplements**: Dangerous potassium levels\n**Sedatives + Alcohol**: Dangerous respiratory depression\n**MAO Inhibitors + Certain Foods**: Hypertensive crisis",
+      "source": "medications_safety.txt",
+      "length": 269
+    },
+    {
+      "id": 44,
+      "content": "### Food-Drug Interactions\n**Grapefruit**: Affects many medications (statins, blood pressure meds)\n**Vitamin K Rich Foods**: Can interfere with warfarin\n**Calcium**: Can reduce absorption of some antibiotics\n**Alcohol**: Can enhance or reduce medication effects",
+      "source": "medications_safety.txt",
+      "length": 261
+    },
+    {
+      "id": 45,
+      "content": "### Age-Related Considerations",
+      "source": "medications_safety.txt",
+      "length": 30
+    },
+    {
+      "id": 46,
+      "content": "#### Pediatric Dosing\n- Always use pediatric formulations\n- Dose by weight, not age\n- Never give aspirin to children with viral infections\n- Check with pediatrician before giving any medication",
+      "source": "medications_safety.txt",
+      "length": 193
+    },
+    {
+      "id": 47,
+      "content": "#### Elderly Considerations\n- Start low, go slow with new medications\n- Higher risk of drug interactions\n- More sensitive to side effects\n- Review medications regularly with healthcare provider",
+      "source": "medications_safety.txt",
+      "length": 193
+    },
+    {
+      "id": 48,
+      "content": "## Medication Safety Tips",
+      "source": "medications_safety.txt",
+      "length": 25
+    },
+    {
+      "id": 49,
+      "content": "### Storage Guidelines\n- Store in cool, dry place (not bathroom)\n- Keep original containers with labels\n- Check expiration dates regularly\n- Dispose of expired medications safely\n- Keep medications away from children",
+      "source": "medications_safety.txt",
+      "length": 216
+    },
+    {
+      "id": 50,
+      "content": "### Taking Medications Safely\n1. **Read labels carefully** - dose, timing, special instructions\n2. **Use measuring devices** provided with liquid medications\n3. **Set reminders** for consistent timing\n4. **Keep updated list** of all medications and supplements\n5. **Inform all healthcare providers** about all medications taken",
+      "source": "medications_safety.txt",
+      "length": 327
+    },
+    {
+      "id": 51,
+      "content": "### When to Contact Healthcare Provider\n- Unexpected side effects\n- Symptoms don't improve as expected\n- Questions about drug interactions\n- Need to stop medication before surgery\n- Running low on prescription medications",
+      "source": "medications_safety.txt",
+      "length": 221
+    },
+    {
+      "id": 52,
+      "content": "### Emergency Situations\n**Seek immediate medical attention for:**\n- Severe allergic reactions (difficulty breathing, swelling)\n- Signs of overdose (confusion, difficulty breathing, unconsciousness)\n- Severe side effects (chest pain, severe rash, high fever)",
+      "source": "medications_safety.txt",
+      "length": 258
+    },
+    {
+      "id": 53,
+      "content": "## Supplement and Herbal Medicine Safety",
+      "source": "medications_safety.txt",
+      "length": 40
+    },
+    {
+      "id": 54,
+      "content": "### Common Supplements\n**Multivitamins**: Generally safe, avoid mega-doses\n**Vitamin D**: Important for bone health, get blood levels checked\n**Omega-3**: Can interact with blood thinners\n**Probiotics**: Generally safe, may help with antibiotic-related diarrhea",
+      "source": "medications_safety.txt",
+      "length": 261
+    },
+    {
+      "id": 55,
+      "content": "### Herbal Interactions\n**St. John's Wort**: Interferes with many prescription medications\n**Ginkgo**: Can increase bleeding risk\n**Garlic supplements**: Can enhance blood-thinning effects\n**Always inform healthcare providers** about all supplements taken",
+      "source": "medications_safety.txt",
+      "length": 255
+    },
+    {
+      "id": 56,
+      "content": "**Disclaimer**: This information is for educational purposes only. Always consult healthcare professionals before starting, stopping, or changing any medications. Never disregard professional medical advice based on information provided here.",
+      "source": "medications_safety.txt",
+      "length": 243
+    },
+    {
+      "id": 57,
+      "content": "# Cardiology - Heart and Cardiovascular Health",
+      "source": "cardiology.txt",
+      "length": 47
+    },
+    {
+      "id": 58,
+      "content": "## Common Cardiovascular Conditions",
+      "source": "cardiology.txt",
+      "length": 35
+    },
+    {
+      "id": 59,
+      "content": "### Coronary Artery Disease (CAD)\n**Definition**: Narrowing of coronary arteries due to plaque buildup\n**Risk Factors**: High cholesterol, hypertension, smoking, diabetes, family history\n**Symptoms**: Chest pain (angina), shortness of breath, fatigue\n**Management**: Lifestyle changes, medications, possible procedures (angioplasty, bypass)",
+      "source": "cardiology.txt",
+      "length": 340
+    },
+    {
+      "id": 60,
+      "content": "### Heart Failure\n**Definition**: Heart's inability to pump blood effectively\n**Types**: Systolic (reduced ejection fraction) vs. Diastolic (preserved ejection fraction)\n**Symptoms**: Shortness of breath, fatigue, swelling in legs/feet\n**Management**: ACE inhibitors, diuretics, lifestyle modifications",
+      "source": "cardiology.txt",
+      "length": 302
+    },
+    {
+      "id": 61,
+      "content": "### Atrial Fibrillation\n**Definition**: Irregular heart rhythm affecting the atria\n**Symptoms**: Palpitations, fatigue, shortness of breath, dizziness\n**Complications**: Increased stroke risk\n**Management**: Rate/rhythm control, anticoagulation therapy",
+      "source": "cardiology.txt",
+      "length": 252
+    },
+    {
+      "id": 62,
+      "content": "## Cardiovascular Risk Assessment\n### Framingham Risk Score\n- Estimates 10-year cardiovascular disease risk\n- Factors: Age, sex, cholesterol levels, blood pressure, smoking, diabetes",
+      "source": "cardiology.txt",
+      "length": 182
+    },
+    {
+      "id": 63,
+      "content": "### ASCVD Risk Calculator\n- American Heart Association tool\n- Guides statin therapy decisions\n- Includes race/ethnicity factors",
+      "source": "cardiology.txt",
+      "length": 127
+    },
+    {
+      "id": 64,
+      "content": "## Heart-Healthy Lifestyle\n### Diet Recommendations\n- DASH diet or Mediterranean diet\n- Limit sodium to <2300mg/day\n- Increase fruits, vegetables, whole grains\n- Choose lean proteins and healthy fats",
+      "source": "cardiology.txt",
+      "length": 199
+    },
+    {
+      "id": 65,
+      "content": "### Exercise Guidelines\n- 150 minutes moderate-intensity aerobic activity weekly\n- 2+ days of muscle-strengthening activities\n- Start slowly and progress gradually",
+      "source": "cardiology.txt",
+      "length": 163
+    },
+    {
+      "id": 66,
+      "content": "### Risk Factor Management\n- Blood pressure <130/80 mmHg\n- LDL cholesterol <100 mg/dL (lower for high-risk patients)\n- HbA1c <7% for diabetes\n- Smoking cessation",
+      "source": "cardiology.txt",
+      "length": 161
+    },
+    {
+      "id": 67,
+      "content": "**Emergency Signs**: Call 911 for chest pain, severe shortness of breath, sudden weakness, or signs of stroke.",
+      "source": "cardiology.txt",
+      "length": 111
+    }
+  ],
+  "metadata": {
+    "created": "2025-06-14 14:30:12.984512",
+    "model": "simple-text-search",
+    "total_files": 4
+  }
+}
